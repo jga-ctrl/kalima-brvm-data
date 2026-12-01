@@ -6,185 +6,185 @@
       "symbol": "ABJC",
       "name": "SERVAIR ABIDJAN  COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 2545,
-      "previousClose": 2500,
-      "openPrice": 2405,
-      "dayChangePct": 6.04,
-      "dailyChangePercent": 6.04,
-      "dayVolume": 491,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 2590,
+      "previousClose": 2545,
+      "openPrice": 2550,
+      "dayChangePct": 1.77,
+      "dailyChangePercent": 1.77,
+      "dayVolume": 1103,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2545,
-          "volume": 491
+          "date": "2026-12-01",
+          "close": 2590,
+          "volume": 1103
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BBGC",
       "name": "BRIDGE BANK GROUP COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 7855,
-      "previousClose": 7855,
-      "openPrice": 7600,
-      "dayChangePct": 3.36,
-      "dailyChangePercent": 3.36,
-      "dayVolume": 5158,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 8195,
+      "previousClose": 8195,
+      "openPrice": 8350,
+      "dayChangePct": 4.33,
+      "dailyChangePercent": 4.33,
+      "dayVolume": 18979,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7855,
-          "volume": 5158
+          "date": "2026-12-01",
+          "close": 8195,
+          "volume": 18979
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BICB",
       "name": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
       "currency": "XOF",
-      "lastPrice": 7055,
-      "previousClose": 7055,
-      "openPrice": 7100,
-      "dayChangePct": 0.07,
-      "dailyChangePercent": 0.07,
-      "dayVolume": 1394,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 7555,
+      "previousClose": 7540,
+      "openPrice": 7545,
+      "dayChangePct": 7.09,
+      "dailyChangePercent": 7.09,
+      "dayVolume": 1827,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7055,
-          "volume": 1394
+          "date": "2026-12-01",
+          "close": 7555,
+          "volume": 1827
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BICC",
       "name": "BICI COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 28000,
-      "previousClose": 28200,
-      "openPrice": 28195,
-      "dayChangePct": -0.71,
-      "dailyChangePercent": -0.71,
-      "dayVolume": 618,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 28500,
+      "previousClose": 28500,
+      "openPrice": 28200,
+      "dayChangePct": 1.79,
+      "dailyChangePercent": 1.79,
+      "dayVolume": 20,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 28000,
-          "volume": 618
+          "date": "2026-12-01",
+          "close": 28500,
+          "volume": 20
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BNBC",
       "name": "BERNABE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1700,
-      "previousClose": 1700,
-      "openPrice": 1660,
-      "dayChangePct": 3.34,
-      "dailyChangePercent": 3.34,
-      "dayVolume": 1111,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 1795,
+      "previousClose": 1795,
+      "openPrice": 1710,
+      "dayChangePct": 5.59,
+      "dailyChangePercent": 5.59,
+      "dayVolume": 251,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1700,
-          "volume": 1111
+          "date": "2026-12-01",
+          "close": 1795,
+          "volume": 251
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BOAB",
       "name": "BANK OF AFRICA BENIN",
       "currency": "XOF",
-      "lastPrice": 8170,
-      "previousClose": 8150,
-      "openPrice": 8100,
-      "dayChangePct": 0.25,
-      "dailyChangePercent": 0.25,
-      "dayVolume": 5153,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 8400,
+      "previousClose": 8500,
+      "openPrice": 8105,
+      "dayChangePct": 2.82,
+      "dailyChangePercent": 2.82,
+      "dayVolume": 1631,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 8170,
-          "volume": 5153
+          "date": "2026-12-01",
+          "close": 8400,
+          "volume": 1631
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BOABF",
       "name": "BANK OF AFRICA BURKINA FASO",
       "currency": "XOF",
-      "lastPrice": 7295,
-      "previousClose": 7200,
-      "openPrice": 7300,
-      "dayChangePct": -0.21,
-      "dailyChangePercent": -0.21,
-      "dayVolume": 2396,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 7450,
+      "previousClose": 7345,
+      "openPrice": 7350,
+      "dayChangePct": 2.12,
+      "dailyChangePercent": 2.12,
+      "dayVolume": 2881,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7295,
-          "volume": 2396
+          "date": "2026-12-01",
+          "close": 7450,
+          "volume": 2881
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BOAC",
       "name": "BANK OF AFRICA COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 10500,
-      "previousClose": 10700,
-      "openPrice": 10525,
-      "dayChangePct": -0.24,
-      "dailyChangePercent": -0.24,
-      "dayVolume": 13387,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 11270,
+      "previousClose": 11285,
+      "openPrice": 10500,
+      "dayChangePct": 7.33,
+      "dailyChangePercent": 7.33,
+      "dayVolume": 1952,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 10500,
-          "volume": 13387
+          "date": "2026-12-01",
+          "close": 11270,
+          "volume": 1952
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BOAM",
@@ -192,160 +192,160 @@
       "currency": "XOF",
       "lastPrice": 5500,
       "previousClose": 5500,
-      "openPrice": 5250,
-      "dayChangePct": 5.67,
-      "dailyChangePercent": 5.67,
-      "dayVolume": 4753,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "openPrice": 5500,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 5897,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 5500,
-          "volume": 4753
+          "volume": 5897
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BOAN",
       "name": "BANK OF AFRICA NIGER",
       "currency": "XOF",
-      "lastPrice": 4480,
-      "previousClose": 4485,
-      "openPrice": 4290,
-      "dayChangePct": -0.33,
-      "dailyChangePercent": -0.33,
-      "dayVolume": 1338,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 4500,
+      "previousClose": 4500,
+      "openPrice": 4690,
+      "dayChangePct": 0.45,
+      "dailyChangePercent": 0.45,
+      "dayVolume": 3704,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 4480,
-          "volume": 1338
+          "date": "2026-12-01",
+          "close": 4500,
+          "volume": 3704
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "BOAS",
       "name": "BANK OF AFRICA SENEGAL",
       "currency": "XOF",
-      "lastPrice": 7500,
-      "previousClose": 7410,
-      "openPrice": 7200,
-      "dayChangePct": 0.6,
-      "dailyChangePercent": 0.6,
-      "dayVolume": 3211,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 7615,
+      "previousClose": 7500,
+      "openPrice": 7460,
+      "dayChangePct": 1.53,
+      "dailyChangePercent": 1.53,
+      "dayVolume": 5983,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7500,
-          "volume": 3211
+          "date": "2026-12-01",
+          "close": 7615,
+          "volume": 5983
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "CABC",
       "name": "SICABLE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 2500,
-      "previousClose": 2500,
-      "openPrice": 2500,
-      "dayChangePct": 0.4,
-      "dailyChangePercent": 0.4,
-      "dayVolume": 368,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 2685,
+      "previousClose": 2685,
+      "openPrice": 2350,
+      "dayChangePct": 7.4,
+      "dailyChangePercent": 7.4,
+      "dayVolume": 1456,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2500,
-          "volume": 368
+          "date": "2026-12-01",
+          "close": 2685,
+          "volume": 1456
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "CBIBF",
       "name": "CORIS BANK INTERNATIONAL BURKINA FASO",
       "currency": "XOF",
-      "lastPrice": 25800,
-      "previousClose": 25445,
-      "openPrice": 23980,
+      "lastPrice": 27735,
+      "previousClose": 27735,
+      "openPrice": 26505,
       "dayChangePct": 7.5,
       "dailyChangePercent": 7.5,
-      "dayVolume": 627,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayVolume": 313,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 25800,
-          "volume": 627
+          "date": "2026-12-01",
+          "close": 27735,
+          "volume": 313
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "CFAC",
       "name": "CFAO MOTORS COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1160,
+      "lastPrice": 1140,
       "previousClose": 1160,
-      "openPrice": 1100,
-      "dayChangePct": 5.45,
-      "dailyChangePercent": 5.45,
-      "dayVolume": 779,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "openPrice": 1110,
+      "dayChangePct": -1.72,
+      "dailyChangePercent": -1.72,
+      "dayVolume": 9960,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1160,
-          "volume": 779
+          "date": "2026-12-01",
+          "close": 1140,
+          "volume": 9960
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "CIEC",
       "name": "CIE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 4250,
-      "previousClose": 4230,
-      "openPrice": 4230,
-      "dayChangePct": 0.47,
-      "dailyChangePercent": 0.47,
-      "dayVolume": 2633,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 4300,
+      "previousClose": 4250,
+      "openPrice": 4250,
+      "dayChangePct": 1.18,
+      "dailyChangePercent": 1.18,
+      "dayVolume": 3029,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 4250,
-          "volume": 2633
+          "date": "2026-12-01",
+          "close": 4300,
+          "volume": 3029
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "ECOC",
@@ -353,22 +353,22 @@
       "currency": "XOF",
       "lastPrice": 13700,
       "previousClose": 13700,
-      "openPrice": 13500,
-      "dayChangePct": -1.44,
-      "dailyChangePercent": -1.44,
-      "dayVolume": 1698,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "openPrice": 13700,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 2084,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 13700,
-          "volume": 1698
+          "volume": 2084
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "ETIT",
@@ -376,22 +376,22 @@
       "currency": "XOF",
       "lastPrice": 50,
       "previousClose": 50,
-      "openPrice": 50,
+      "openPrice": 51,
       "dayChangePct": 0,
       "dailyChangePercent": 0,
-      "dayVolume": 482172,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayVolume": 571315,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 50,
-          "volume": 482172
+          "volume": 571315
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "FTSC",
@@ -399,321 +399,321 @@
       "currency": "XOF",
       "lastPrice": 1350,
       "previousClose": 1350,
-      "openPrice": 1370,
-      "dayChangePct": -1.46,
-      "dailyChangePercent": -1.46,
-      "dayVolume": 4477,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "openPrice": 1350,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 3860,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 1350,
-          "volume": 4477
+          "volume": 3860
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "LNBB",
       "name": "LOTERIE NATIONALE DU BENIN",
       "currency": "XOF",
-      "lastPrice": 3845,
-      "previousClose": 3845,
-      "openPrice": 3890,
-      "dayChangePct": -1.16,
-      "dailyChangePercent": -1.16,
-      "dayVolume": 567,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 3850,
+      "previousClose": 3800,
+      "openPrice": 3625,
+      "dayChangePct": 0.13,
+      "dailyChangePercent": 0.13,
+      "dayVolume": 311,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 3845,
-          "volume": 567
+          "date": "2026-12-01",
+          "close": 3850,
+          "volume": 311
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "NEIC",
       "name": "NEI-CEDA COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1665,
-      "previousClose": 1665,
-      "openPrice": 1770,
-      "dayChangePct": -6.46,
-      "dailyChangePercent": -6.46,
-      "dayVolume": 498,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 1600,
+      "previousClose": 1600,
+      "openPrice": 1560,
+      "dayChangePct": -3.9,
+      "dailyChangePercent": -3.9,
+      "dayVolume": 1172,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1665,
-          "volume": 498
+          "date": "2026-12-01",
+          "close": 1600,
+          "volume": 1172
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "NSBC",
       "name": "NSIA BANQUE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 15000,
-      "previousClose": 15000,
-      "openPrice": 15990,
-      "dayChangePct": -6.22,
-      "dailyChangePercent": -6.22,
-      "dayVolume": 5199,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 15950,
+      "previousClose": 15900,
+      "openPrice": 15005,
+      "dayChangePct": 6.33,
+      "dailyChangePercent": 6.33,
+      "dayVolume": 532,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 15000,
-          "volume": 5199
+          "date": "2026-12-01",
+          "close": 15950,
+          "volume": 532
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "NTLC",
       "name": "NESTLE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 11850,
-      "previousClose": 11800,
+      "lastPrice": 12500,
+      "previousClose": 12500,
       "openPrice": 11800,
-      "dayChangePct": 0.42,
-      "dailyChangePercent": 0.42,
-      "dayVolume": 287,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayChangePct": 5.49,
+      "dailyChangePercent": 5.49,
+      "dayVolume": 196,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 11850,
-          "volume": 287
+          "date": "2026-12-01",
+          "close": 12500,
+          "volume": 196
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "ONTBF",
       "name": "ONATEL BURKINA FASO",
       "currency": "XOF",
-      "lastPrice": 2800,
+      "lastPrice": 2810,
       "previousClose": 2800,
-      "openPrice": 2945,
-      "dayChangePct": -5.08,
-      "dailyChangePercent": -5.08,
-      "dayVolume": 49342,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "openPrice": 2820,
+      "dayChangePct": 0.36,
+      "dailyChangePercent": 0.36,
+      "dayVolume": 990,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2800,
-          "volume": 49342
+          "date": "2026-12-01",
+          "close": 2810,
+          "volume": 990
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "ORAC",
       "name": "ORANGE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 18300,
-      "previousClose": 18500,
-      "openPrice": 18000,
-      "dayChangePct": 1.72,
-      "dailyChangePercent": 1.72,
-      "dayVolume": 3039,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 18900,
+      "previousClose": 18700,
+      "openPrice": 18300,
+      "dayChangePct": 3.28,
+      "dailyChangePercent": 3.28,
+      "dayVolume": 1294,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 18300,
-          "volume": 3039
+          "date": "2026-12-01",
+          "close": 18900,
+          "volume": 1294
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "ORGT",
       "name": "ORAGROUP TOGO",
       "currency": "XOF",
-      "lastPrice": 2315,
-      "previousClose": 2310,
-      "openPrice": 2255,
-      "dayChangePct": 0.22,
-      "dailyChangePercent": 0.22,
-      "dayVolume": 868,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 2475,
+      "previousClose": 2450,
+      "openPrice": 2350,
+      "dayChangePct": 6.91,
+      "dailyChangePercent": 6.91,
+      "dayVolume": 1297,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2315,
-          "volume": 868
+          "date": "2026-12-01",
+          "close": 2475,
+          "volume": 1297
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "PALC",
       "name": "PALM COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 7310,
-      "previousClose": 7350,
-      "openPrice": 7350,
-      "dayChangePct": -0.54,
-      "dailyChangePercent": -0.54,
-      "dayVolume": 652,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 7350,
+      "previousClose": 7310,
+      "openPrice": 7305,
+      "dayChangePct": 0.55,
+      "dailyChangePercent": 0.55,
+      "dayVolume": 3172,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7310,
-          "volume": 652
+          "date": "2026-12-01",
+          "close": 7350,
+          "volume": 3172
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "PRSC",
       "name": "TRACTAFRIC MOTORS COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 3500,
-      "previousClose": 3500,
-      "openPrice": 3450,
-      "dayChangePct": 1.45,
-      "dailyChangePercent": 1.45,
-      "dayVolume": 216,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 3700,
+      "previousClose": 3700,
+      "openPrice": 3500,
+      "dayChangePct": 5.71,
+      "dailyChangePercent": 5.71,
+      "dayVolume": 1591,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 3500,
-          "volume": 216
+          "date": "2026-12-01",
+          "close": 3700,
+          "volume": 1591
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SAFC",
       "name": "SAFCA COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 3300,
-      "previousClose": 3300,
-      "openPrice": 3100,
-      "dayChangePct": 5.94,
-      "dailyChangePercent": 5.94,
-      "dayVolume": 1738,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 3545,
+      "previousClose": 3545,
+      "openPrice": 3545,
+      "dayChangePct": 7.42,
+      "dailyChangePercent": 7.42,
+      "dayVolume": 1988,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 3300,
-          "volume": 1738
+          "date": "2026-12-01",
+          "close": 3545,
+          "volume": 1988
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SCRC",
       "name": "SUCRIVOIRE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1390,
-      "previousClose": 1375,
-      "openPrice": 1405,
-      "dayChangePct": -2.11,
-      "dailyChangePercent": -2.11,
-      "dayVolume": 17082,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 1410,
+      "previousClose": 1415,
+      "openPrice": 1290,
+      "dayChangePct": 1.44,
+      "dailyChangePercent": 1.44,
+      "dayVolume": 8470,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1390,
-          "volume": 17082
+          "date": "2026-12-01",
+          "close": 1410,
+          "volume": 8470
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SDCC",
       "name": "SODE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 10005,
-      "previousClose": 10150,
-      "openPrice": 10150,
-      "dayChangePct": -1.43,
-      "dailyChangePercent": -1.43,
-      "dayVolume": 645,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 10245,
+      "previousClose": 10245,
+      "openPrice": 10010,
+      "dayChangePct": 2.4,
+      "dailyChangePercent": 2.4,
+      "dayVolume": 834,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 10005,
-          "volume": 645
+          "date": "2026-12-01",
+          "close": 10245,
+          "volume": 834
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SDSC",
       "name": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 2725,
-      "previousClose": 2725,
-      "openPrice": 2740,
-      "dayChangePct": -1.09,
-      "dailyChangePercent": -1.09,
-      "dayVolume": 2207,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 2530,
+      "previousClose": 2530,
+      "openPrice": 2720,
+      "dayChangePct": -7.16,
+      "dailyChangePercent": -7.16,
+      "dayVolume": 1070,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2725,
-          "volume": 2207
+          "date": "2026-12-01",
+          "close": 2530,
+          "volume": 1070
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SEMC",
@@ -725,87 +725,87 @@
       "dayChangePct": 0,
       "dailyChangePercent": 0,
       "dayVolume": 0,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 1495,
           "volume": 0
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SGBC",
       "name": "SOCIETE GENERALE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 36000,
-      "previousClose": 36200,
-      "openPrice": 35500,
-      "dayChangePct": -0.55,
-      "dailyChangePercent": -0.55,
-      "dayVolume": 3515,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 37000,
+      "previousClose": 37000,
+      "openPrice": 36140,
+      "dayChangePct": 2.78,
+      "dailyChangePercent": 2.78,
+      "dayVolume": 3120,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 36000,
-          "volume": 3515
+          "date": "2026-12-01",
+          "close": 37000,
+          "volume": 3120
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SHEC",
       "name": "VIVO ENERGY COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1750,
-      "previousClose": 1750,
+      "lastPrice": 1800,
+      "previousClose": 1800,
       "openPrice": 1780,
-      "dayChangePct": -1.69,
-      "dailyChangePercent": -1.69,
-      "dayVolume": 2203,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayChangePct": 2.86,
+      "dailyChangePercent": 2.86,
+      "dayVolume": 1868,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1750,
-          "volume": 2203
+          "date": "2026-12-01",
+          "close": 1800,
+          "volume": 1868
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SIBC",
       "name": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 7200,
-      "previousClose": 7200,
-      "openPrice": 7115,
-      "dayChangePct": 1.19,
-      "dailyChangePercent": 1.19,
-      "dayVolume": 5072,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 7420,
+      "previousClose": 7430,
+      "openPrice": 7200,
+      "dayChangePct": 3.06,
+      "dailyChangePercent": 3.06,
+      "dayVolume": 6609,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7200,
-          "volume": 5072
+          "date": "2026-12-01",
+          "close": 7420,
+          "volume": 6609
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SICC",
@@ -817,248 +817,248 @@
       "dayChangePct": 0,
       "dailyChangePercent": 0,
       "dayVolume": 0,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 8400,
           "volume": 0
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SIVC",
       "name": "ERIUM COTE D’IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1265,
-      "previousClose": 1265,
-      "openPrice": 1265,
-      "dayChangePct": -7.33,
-      "dailyChangePercent": -7.33,
-      "dayVolume": 2423,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 1225,
+      "previousClose": 1225,
+      "openPrice": 1200,
+      "dayChangePct": -3.16,
+      "dailyChangePercent": -3.16,
+      "dayVolume": 4896,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1265,
-          "volume": 2423
+          "date": "2026-12-01",
+          "close": 1225,
+          "volume": 4896
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SLBC",
       "name": "SOLIBRA COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 34500,
-      "previousClose": 34990,
-      "openPrice": 34990,
-      "dayChangePct": -1.43,
-      "dailyChangePercent": -1.43,
-      "dayVolume": 409,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 36000,
+      "previousClose": 36000,
+      "openPrice": 34500,
+      "dayChangePct": 4.35,
+      "dailyChangePercent": 4.35,
+      "dayVolume": 938,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 34500,
-          "volume": 409
+          "date": "2026-12-01",
+          "close": 36000,
+          "volume": 938
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SMBC",
       "name": "SMB COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 16555,
-      "previousClose": 16555,
-      "openPrice": 16350,
-      "dayChangePct": -4.42,
-      "dailyChangePercent": -4.42,
-      "dayVolume": 402,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 17500,
+      "previousClose": 17790,
+      "openPrice": 17400,
+      "dayChangePct": 5.71,
+      "dailyChangePercent": 5.71,
+      "dayVolume": 478,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 16555,
-          "volume": 402
+          "date": "2026-12-01",
+          "close": 17500,
+          "volume": 478
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SNTS",
       "name": "SONATEL SENEGAL",
       "currency": "XOF",
-      "lastPrice": 3600,
-      "previousClose": 3600,
-      "openPrice": 3575,
-      "dayChangePct": 0.7,
-      "dailyChangePercent": 0.7,
-      "dayVolume": 112228,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 3680,
+      "previousClose": 3685,
+      "openPrice": 3650,
+      "dayChangePct": 2.22,
+      "dailyChangePercent": 2.22,
+      "dayVolume": 99124,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 3600,
-          "volume": 112228
+          "date": "2026-12-01",
+          "close": 3680,
+          "volume": 99124
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SOGC",
       "name": "SOGB COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 7150,
-      "previousClose": 7200,
+      "lastPrice": 7200,
+      "previousClose": 7150,
       "openPrice": 7230,
-      "dayChangePct": -1.11,
-      "dailyChangePercent": -1.11,
-      "dayVolume": 2113,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayChangePct": 0.7,
+      "dailyChangePercent": 0.7,
+      "dayVolume": 551,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7150,
-          "volume": 2113
+          "date": "2026-12-01",
+          "close": 7200,
+          "volume": 551
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "SPHC",
       "name": "SAPH COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 7505,
-      "previousClose": 7505,
-      "openPrice": 7600,
-      "dayChangePct": -1.25,
-      "dailyChangePercent": -1.25,
-      "dayVolume": 1892,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 7605,
+      "previousClose": 7600,
+      "openPrice": 7785,
+      "dayChangePct": 1.33,
+      "dailyChangePercent": 1.33,
+      "dayVolume": 366,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 7505,
-          "volume": 1892
+          "date": "2026-12-01",
+          "close": 7605,
+          "volume": 366
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "STAC",
       "name": "SETAO COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 2350,
-      "previousClose": 2350,
-      "openPrice": 2385,
-      "dayChangePct": -1.67,
-      "dailyChangePercent": -1.67,
-      "dayVolume": 917,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 2335,
+      "previousClose": 2335,
+      "openPrice": 2215,
+      "dayChangePct": -0.64,
+      "dailyChangePercent": -0.64,
+      "dayVolume": 5524,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2350,
-          "volume": 917
+          "date": "2026-12-01",
+          "close": 2335,
+          "volume": 5524
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "STBC",
       "name": "SITAB COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 20200,
-      "previousClose": 20000,
+      "lastPrice": 21500,
+      "previousClose": 21500,
       "openPrice": 20000,
-      "dayChangePct": 1,
-      "dailyChangePercent": 1,
-      "dayVolume": 235,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayChangePct": 6.44,
+      "dailyChangePercent": 6.44,
+      "dayVolume": 1216,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 20200,
-          "volume": 235
+          "date": "2026-12-01",
+          "close": 21500,
+          "volume": 1216
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "TTLC",
       "name": "TOTALENERGIES MARKETING COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 2960,
-      "previousClose": 2940,
-      "openPrice": 2945,
-      "dayChangePct": 2.07,
-      "dailyChangePercent": 2.07,
-      "dayVolume": 1431,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 2900,
+      "previousClose": 2900,
+      "openPrice": 2955,
+      "dayChangePct": -2.03,
+      "dailyChangePercent": -2.03,
+      "dayVolume": 1345,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 2960,
-          "volume": 1431
+          "date": "2026-12-01",
+          "close": 2900,
+          "volume": 1345
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "TTLS",
       "name": "TOTALENERGIES MARKETING SENEGAL",
       "currency": "XOF",
-      "lastPrice": 3445,
+      "lastPrice": 3495,
       "previousClose": 3445,
-      "openPrice": 3315,
-      "dayChangePct": 3.92,
-      "dailyChangePercent": 3.92,
-      "dayVolume": 1111,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "openPrice": 3500,
+      "dayChangePct": 1.45,
+      "dailyChangePercent": 1.45,
+      "dayVolume": 2396,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 3445,
-          "volume": 1111
+          "date": "2026-12-01",
+          "close": 3495,
+          "volume": 2396
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "UNLC",
@@ -1066,62 +1066,62 @@
       "currency": "XOF",
       "lastPrice": 38850,
       "previousClose": 38850,
-      "openPrice": 0,
+      "openPrice": 38850,
       "dayChangePct": 0,
       "dailyChangePercent": 0,
-      "dayVolume": 0,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "dayVolume": 2,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-01",
           "close": 38850,
-          "volume": 0
+          "volume": 2
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     },
     {
       "symbol": "UNXC",
       "name": "UNIWAX COTE D'IVOIRE",
       "currency": "XOF",
-      "lastPrice": 1690,
-      "previousClose": 1685,
-      "openPrice": 1580,
-      "dayChangePct": -0.59,
-      "dailyChangePercent": -0.59,
-      "dayVolume": 3238,
-      "sessionDate": "2026-11-30",
-      "sessionTime": "17:15",
+      "lastPrice": 1710,
+      "previousClose": 1710,
+      "openPrice": 1690,
+      "dayChangePct": 1.18,
+      "dailyChangePercent": 1.18,
+      "dayVolume": 4296,
+      "sessionDate": "2026-12-01",
+      "sessionTime": "21:15",
       "priceSeries": [
         {
-          "date": "2026-11-30",
-          "close": 1690,
-          "volume": 3238
+          "date": "2026-12-01",
+          "close": 1710,
+          "volume": 4296
         }
       ],
       "source": "BRVM — séance officielle fermée (cours actions)",
       "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
-      "fetchedAt": "2026-11-30T17:20:42.886Z"
+      "fetchedAt": "2026-12-01T21:25:49.231Z"
     }
   ],
   "source": "BRVM — séance officielle fermée (cours actions)",
   "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
   "certification": {
     "status": "official-brvm-session-closed",
-    "sessionDate": "2026-11-30",
+    "sessionDate": "2026-12-01",
     "sourceUrl": "https://www.brvm.org/fr/cours-actions/0",
     "continuityChecked": true,
     "continuityStatus": "warning",
-    "continuityRate": 0.2708333333333333,
-    "continuityMatches": 13,
+    "continuityRate": 0.3125,
+    "continuityMatches": 15,
     "continuityComparable": 48,
-    "continuityReason": "continuité de séance insuffisante (13/48, 27.1%). Exemples: ABJC:2400->veille=2500, BBGC:7600->veille=7855, BICB:7050->veille=7055, BNBC:1645->veille=1700, BOABF:7310->veille=7200, BOAC:10525->veille=10700, BOAM:5205->veille=5500, BOAN:4495->veille=4485",
-    "previousPublishedSession": "2026-11-27"
+    "continuityReason": "continuité de séance insuffisante (15/48, 31.3%). Exemples: BBGC:7855->veille=8195, BICB:7055->veille=7540, BICC:28000->veille=28500, BNBC:1700->veille=1795, BOAB:8170->veille=8500, BOABF:7295->veille=7345, BOAC:10500->veille=11285, BOAN:4480->veille=4500",
+    "previousPublishedSession": "2026-11-30"
   },
-  "sessionDate": "2026-11-30",
-  "sessionTime": "17:15",
-  "fetchedAt": "2026-11-30T17:20:42.886Z"
+  "sessionDate": "2026-12-01",
+  "sessionTime": "21:15",
+  "fetchedAt": "2026-12-01T21:25:49.231Z"
 }
