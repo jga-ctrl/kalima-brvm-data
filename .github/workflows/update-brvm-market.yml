@@ -3,8 +3,13 @@ name: Update BRVM market data
 on:
   schedule:
     # BRVM trading days only. Multiple post-market checks allow for delayed publication.
-    - cron: "17 15,17,19,21 * * 1-5"
+    - cron: "17 7,12,15,17,19,21 * * 1-5"
   workflow_dispatch:
+    inputs:
+      session_date:
+        description: "Séance BOC à récupérer (AAAA-MM-JJ, vide = aujourd’hui)"
+        required: false
+        type: string
   push:
     branches:
       - main
@@ -12,12 +17,20 @@ on:
       - ".github/workflows/update-brvm-market.yml"
       - "scripts/update-brvm-market.mjs"
       - "scripts/require-official-boc.mjs"
+      - "scripts/official-boc.mjs"
+      - "scripts/universe.mjs"
+      - "scripts/test-official-boc.mjs"
+      - "test-fixtures/**"
       - "scripts/verify-market-pipeline.mjs"
   pull_request:
     paths:
       - ".github/workflows/update-brvm-market.yml"
       - "scripts/update-brvm-market.mjs"
       - "scripts/require-official-boc.mjs"
+      - "scripts/official-boc.mjs"
+      - "scripts/universe.mjs"
+      - "scripts/test-official-boc.mjs"
+      - "test-fixtures/**"
       - "scripts/verify-market-pipeline.mjs"
 
 permissions:
@@ -29,7 +42,9 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    env:
+      BOC_SESSION_DATE: ${{ inputs.session_date || '' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -39,12 +54,20 @@ jobs:
         with:
           node-version: 22
 
+      - name: Install PDF text extraction
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+
+      - name: Test BOC extraction
+        run: node --test scripts/test-official-boc.mjs
+
       - name: Require official BRVM BOC for the same closed session
         id: boc
         run: node scripts/require-official-boc.mjs
 
-      - name: Fetch and validate 47 BRVM quotes
+      - name: Fetch and validate 48 BOC quotes
         if: steps.boc.outputs.ready == 'true'
+        env:
+          BOC_SESSION_DATE: ${{ steps.boc.outputs.session_date }}
         run: node scripts/update-brvm-market.mjs
 
       - name: Verify BRVM pipeline locks and feed integrity
