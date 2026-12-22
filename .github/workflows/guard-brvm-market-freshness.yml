@@ -4,12 +4,21 @@ on:
   schedule:
     - cron: "47 15,17,19,21 * * 1-5"
   workflow_dispatch:
+    inputs:
+      session_date:
+        description: "Séance BOC à récupérer (AAAA-MM-JJ, vide = aujourd’hui)"
+        required: false
+        type: string
   pull_request:
     paths:
       - ".github/workflows/guard-brvm-market-freshness.yml"
       - ".github/workflows/update-brvm-market.yml"
       - "scripts/update-brvm-market.mjs"
       - "scripts/require-official-boc.mjs"
+      - "scripts/official-boc.mjs"
+      - "scripts/universe.mjs"
+      - "scripts/test-official-boc.mjs"
+      - "test-fixtures/**"
       - "scripts/market-calendar.mjs"
 
 permissions:
@@ -21,7 +30,9 @@ concurrency:
 
 jobs:
   guard:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    env:
+      BOC_SESSION_DATE: ${{ inputs.session_date || '' }}
     timeout-minutes: 10
     steps:
       - name: Checkout
@@ -46,6 +57,12 @@ jobs:
             process.stdout.write(`stale=${result.refresh}\n`);
           ' >> "$GITHUB_OUTPUT"
 
+      - name: Install PDF text extraction
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+
+      - name: Test BOC extraction
+        run: node --test scripts/test-official-boc.mjs
+
       - name: Require official BRVM BOC for the same closed session
         id: boc
         if: github.event_name == 'pull_request' || steps.freshness.outputs.stale == 'true'
@@ -53,10 +70,14 @@ jobs:
 
       - name: Validate feed updater on pull requests
         if: github.event_name == 'pull_request' && steps.boc.outputs.ready == 'true'
+        env:
+          BOC_SESSION_DATE: ${{ steps.boc.outputs.session_date }}
         run: node scripts/update-brvm-market.mjs
 
       - name: Repair stale feed
         if: github.event_name != 'pull_request' && steps.freshness.outputs.stale == 'true' && steps.boc.outputs.ready == 'true'
+        env:
+          BOC_SESSION_DATE: ${{ steps.boc.outputs.session_date }}
         run: node scripts/update-brvm-market.mjs
 
       - name: Waiting for official BOC
