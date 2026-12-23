@@ -5,288 +5,288 @@
     {
       "symbol": "ABJC",
       "name": "SERVAIR ABIDJAN  COTE D'IVOIRE",
-      "previousClose": 2800,
-      "lastPrice": 2825,
-      "openPrice": 2800,
-      "dayChangePct": 0.89,
-      "dailyChangePercent": 0.89,
-      "dayVolume": 852,
+      "previousClose": 2825,
+      "lastPrice": 2805,
+      "openPrice": 2825,
+      "dayChangePct": -0.71,
+      "dailyChangePercent": -0.71,
+      "dayVolume": 313,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 2825,
-          "volume": 852
+          "date": "2026-12-23",
+          "close": 2805,
+          "volume": 313
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BBGC",
       "name": "BRIDGE BANK GROUP COTE D'IVOIRE",
-      "previousClose": 7950,
-      "lastPrice": 7990,
-      "openPrice": 7900,
-      "dayChangePct": 0.5,
-      "dailyChangePercent": 0.5,
-      "dayVolume": 3126,
+      "previousClose": 7990,
+      "lastPrice": 7950,
+      "openPrice": 7990,
+      "dayChangePct": -0.5,
+      "dailyChangePercent": -0.5,
+      "dayVolume": 7016,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7990,
-          "volume": 3126
+          "date": "2026-12-23",
+          "close": 7950,
+          "volume": 7016
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BICB",
       "name": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
-      "previousClose": 6995,
-      "lastPrice": 7005,
-      "openPrice": 7090,
-      "dayChangePct": 0.14,
-      "dailyChangePercent": 0.14,
-      "dayVolume": 31194,
+      "previousClose": 7005,
+      "lastPrice": 7010,
+      "openPrice": 7005,
+      "dayChangePct": 0.07,
+      "dailyChangePercent": 0.07,
+      "dayVolume": 4187,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7005,
-          "volume": 31194
+          "date": "2026-12-23",
+          "close": 7010,
+          "volume": 4187
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BICC",
       "name": "BICI COTE D'IVOIRE",
-      "previousClose": 28150,
-      "lastPrice": 27500,
-      "openPrice": 28150,
-      "dayChangePct": -2.31,
-      "dailyChangePercent": -2.31,
-      "dayVolume": 161,
+      "previousClose": 27500,
+      "lastPrice": 27530,
+      "openPrice": 28000,
+      "dayChangePct": 0.11,
+      "dailyChangePercent": 0.11,
+      "dayVolume": 212,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 27500,
-          "volume": 161
+          "date": "2026-12-23",
+          "close": 27530,
+          "volume": 212
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BNBC",
       "name": "BERNABE COTE D'IVOIRE",
-      "previousClose": 1745,
-      "lastPrice": 1700,
+      "previousClose": 1700,
+      "lastPrice": 1820,
       "openPrice": 1700,
-      "dayChangePct": -2.58,
-      "dailyChangePercent": -2.58,
-      "dayVolume": 292,
+      "dayChangePct": 7.06,
+      "dailyChangePercent": 7.06,
+      "dayVolume": 150,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 1700,
-          "volume": 292
+          "date": "2026-12-23",
+          "close": 1820,
+          "volume": 150
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BOAB",
       "name": "BANK OF AFRICA BENIN",
-      "previousClose": 8000,
-      "lastPrice": 8005,
-      "openPrice": 8005,
-      "dayChangePct": 0.06,
-      "dailyChangePercent": 0.06,
-      "dayVolume": 8634,
+      "previousClose": 8005,
+      "lastPrice": 8100,
+      "openPrice": 8015,
+      "dayChangePct": 1.19,
+      "dailyChangePercent": 1.19,
+      "dayVolume": 9248,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 8005,
-          "volume": 8634
+          "date": "2026-12-23",
+          "close": 8100,
+          "volume": 9248
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BOABF",
       "name": "BANK OF AFRICA BURKINA FASO",
-      "previousClose": 7550,
-      "lastPrice": 7510,
-      "openPrice": 7000,
-      "dayChangePct": -0.53,
-      "dailyChangePercent": -0.53,
-      "dayVolume": 1685,
+      "previousClose": 7510,
+      "lastPrice": 7495,
+      "openPrice": 7505,
+      "dayChangePct": -0.2,
+      "dailyChangePercent": -0.2,
+      "dayVolume": 6080,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7510,
-          "volume": 1685
+          "date": "2026-12-23",
+          "close": 7495,
+          "volume": 6080
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BOAC",
       "name": "BANK OF AFRICA COTE D'IVOIRE",
-      "previousClose": 11150,
-      "lastPrice": 11135,
-      "openPrice": 11100,
-      "dayChangePct": -0.13,
-      "dailyChangePercent": -0.13,
-      "dayVolume": 2311,
+      "previousClose": 11135,
+      "lastPrice": 11000,
+      "openPrice": 10325,
+      "dayChangePct": -1.21,
+      "dailyChangePercent": -1.21,
+      "dayVolume": 28243,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 11135,
-          "volume": 2311
+          "date": "2026-12-23",
+          "close": 11000,
+          "volume": 28243
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BOAM",
       "name": "BANK OF AFRICA MALI",
-      "previousClose": 5300,
+      "previousClose": 5400,
       "lastPrice": 5400,
-      "openPrice": 5305,
-      "dayChangePct": 1.89,
-      "dailyChangePercent": 1.89,
-      "dayVolume": 6931,
+      "openPrice": 5405,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 7237,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 5400,
-          "volume": 6931
+          "volume": 7237
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BOAN",
       "name": "BANK OF AFRICA NIGER",
-      "previousClose": 4250,
+      "previousClose": 4385,
       "lastPrice": 4385,
-      "openPrice": 4250,
-      "dayChangePct": 3.18,
-      "dailyChangePercent": 3.18,
-      "dayVolume": 4472,
+      "openPrice": 4350,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 22768,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 4385,
-          "volume": 4472
+          "volume": 22768
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "BOAS",
       "name": "BANK OF AFRICA SENEGAL",
-      "previousClose": 7825,
-      "lastPrice": 7845,
-      "openPrice": 7600,
-      "dayChangePct": 0.26,
-      "dailyChangePercent": 0.26,
-      "dayVolume": 1308,
+      "previousClose": 7845,
+      "lastPrice": 7745,
+      "openPrice": 7805,
+      "dayChangePct": -1.27,
+      "dailyChangePercent": -1.27,
+      "dayVolume": 1637,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7845,
-          "volume": 1308
+          "date": "2026-12-23",
+          "close": 7745,
+          "volume": 1637
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "CABC",
       "name": "SICABLE COTE D'IVOIRE",
-      "previousClose": 2360,
+      "previousClose": 2380,
       "lastPrice": 2380,
-      "openPrice": 2400,
-      "dayChangePct": 0.85,
-      "dailyChangePercent": 0.85,
-      "dayVolume": 361,
+      "openPrice": 2380,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 178,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 2380,
-          "volume": 361
+          "volume": 178
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "CBIBF",
       "name": "CORIS BANK INTERNATIONAL BURKINA FASO",
-      "previousClose": 27500,
+      "previousClose": 27000,
       "lastPrice": 27000,
-      "openPrice": 26100,
-      "dayChangePct": -1.82,
-      "dailyChangePercent": -1.82,
-      "dayVolume": 188,
+      "openPrice": 26305,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 2871,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 27000,
-          "volume": 188
+          "volume": 2871
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "CFAC",
@@ -296,393 +296,393 @@
       "openPrice": 1190,
       "dayChangePct": 0,
       "dailyChangePercent": 0,
-      "dayVolume": 762,
+      "dayVolume": 987,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 1190,
-          "volume": 762
+          "volume": 987
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "CIEC",
       "name": "CIE COTE D'IVOIRE",
       "previousClose": 4000,
-      "lastPrice": 4000,
-      "openPrice": 4050,
-      "dayChangePct": 0,
-      "dailyChangePercent": 0,
-      "dayVolume": 18437,
+      "lastPrice": 3995,
+      "openPrice": 4000,
+      "dayChangePct": -0.13,
+      "dailyChangePercent": -0.13,
+      "dayVolume": 2685,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 4000,
-          "volume": 18437
+          "date": "2026-12-23",
+          "close": 3995,
+          "volume": 2685
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "ECOC",
       "name": "ECOBANK COTE D'IVOIRE",
-      "previousClose": 13800,
-      "lastPrice": 14450,
-      "openPrice": 14000,
-      "dayChangePct": 4.71,
-      "dailyChangePercent": 4.71,
-      "dayVolume": 2210,
+      "previousClose": 14450,
+      "lastPrice": 14440,
+      "openPrice": 13760,
+      "dayChangePct": -0.07,
+      "dailyChangePercent": -0.07,
+      "dayVolume": 15288,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 14450,
-          "volume": 2210
+          "date": "2026-12-23",
+          "close": 14440,
+          "volume": 15288
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "ETIT",
       "name": "Ecobank Transnational Incorporated TOGO",
-      "previousClose": 49,
-      "lastPrice": 48,
-      "openPrice": 49,
-      "dayChangePct": -2.04,
-      "dailyChangePercent": -2.04,
-      "dayVolume": 1304294,
+      "previousClose": 48,
+      "lastPrice": 49,
+      "openPrice": 48,
+      "dayChangePct": 2.08,
+      "dailyChangePercent": 2.08,
+      "dayVolume": 314089,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 48,
-          "volume": 1304294
+          "date": "2026-12-23",
+          "close": 49,
+          "volume": 314089
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "FTSC",
       "name": "FILTISAC COTE D'IVOIRE",
-      "previousClose": 1470,
-      "lastPrice": 1400,
-      "openPrice": 1450,
-      "dayChangePct": -4.76,
-      "dailyChangePercent": -4.76,
-      "dayVolume": 2830,
+      "previousClose": 1400,
+      "lastPrice": 1380,
+      "openPrice": 1400,
+      "dayChangePct": -1.43,
+      "dailyChangePercent": -1.43,
+      "dayVolume": 1338,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 1400,
-          "volume": 2830
+          "date": "2026-12-23",
+          "close": 1380,
+          "volume": 1338
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "LNBB",
       "name": "LOTERIE NATIONALE DU BENIN",
-      "previousClose": 3505,
-      "lastPrice": 3600,
-      "openPrice": 3505,
-      "dayChangePct": 2.71,
-      "dailyChangePercent": 2.71,
-      "dayVolume": 1118,
+      "previousClose": 3600,
+      "lastPrice": 3640,
+      "openPrice": 3600,
+      "dayChangePct": 1.11,
+      "dailyChangePercent": 1.11,
+      "dayVolume": 1843,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 3600,
-          "volume": 1118
+          "date": "2026-12-23",
+          "close": 3640,
+          "volume": 1843
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "NEIC",
       "name": "NEI-CEDA COTE D'IVOIRE",
-      "previousClose": 1695,
-      "lastPrice": 1600,
-      "openPrice": 1685,
-      "dayChangePct": -5.6,
-      "dailyChangePercent": -5.6,
-      "dayVolume": 1704,
+      "previousClose": 1600,
+      "lastPrice": 1500,
+      "openPrice": 1600,
+      "dayChangePct": -6.25,
+      "dailyChangePercent": -6.25,
+      "dayVolume": 748,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 1600,
-          "volume": 1704
+          "date": "2026-12-23",
+          "close": 1500,
+          "volume": 748
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "NSBC",
       "name": "NSIA BANQUE COTE D'IVOIRE",
-      "previousClose": 16100,
-      "lastPrice": 16080,
-      "openPrice": 16100,
-      "dayChangePct": -0.12,
-      "dailyChangePercent": -0.12,
-      "dayVolume": 573,
+      "previousClose": 16080,
+      "lastPrice": 15800,
+      "openPrice": 16080,
+      "dayChangePct": -1.74,
+      "dailyChangePercent": -1.74,
+      "dayVolume": 1060,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 16080,
-          "volume": 573
+          "date": "2026-12-23",
+          "close": 15800,
+          "volume": 1060
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "NTLC",
       "name": "NESTLE COTE D'IVOIRE",
-      "previousClose": 11400,
-      "lastPrice": 11300,
+      "previousClose": 11300,
+      "lastPrice": 11500,
       "openPrice": 11400,
-      "dayChangePct": -0.88,
-      "dailyChangePercent": -0.88,
-      "dayVolume": 718,
+      "dayChangePct": 1.77,
+      "dailyChangePercent": 1.77,
+      "dayVolume": 484,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 11300,
-          "volume": 718
+          "date": "2026-12-23",
+          "close": 11500,
+          "volume": 484
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "ONTBF",
       "name": "ONATEL BURKINA FASO",
       "previousClose": 2695,
-      "lastPrice": 2695,
-      "openPrice": 2700,
-      "dayChangePct": 0,
-      "dailyChangePercent": 0,
-      "dayVolume": 1127,
+      "lastPrice": 2790,
+      "openPrice": 2690,
+      "dayChangePct": 3.53,
+      "dailyChangePercent": 3.53,
+      "dayVolume": 12065,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 2695,
-          "volume": 1127
+          "date": "2026-12-23",
+          "close": 2790,
+          "volume": 12065
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "ORAC",
       "name": "ORANGE COTE D'IVOIRE",
-      "previousClose": 19700,
+      "previousClose": 20100,
       "lastPrice": 20100,
-      "openPrice": 19700,
-      "dayChangePct": 2.03,
-      "dailyChangePercent": 2.03,
-      "dayVolume": 893,
+      "openPrice": 20490,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 276,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 20100,
-          "volume": 893
+          "volume": 276
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "ORGT",
       "name": "ORAGROUP TOGO",
-      "previousClose": 2620,
-      "lastPrice": 2600,
-      "openPrice": 2500,
-      "dayChangePct": -0.76,
-      "dailyChangePercent": -0.76,
-      "dayVolume": 69,
+      "previousClose": 2600,
+      "lastPrice": 2520,
+      "openPrice": 2600,
+      "dayChangePct": -3.08,
+      "dailyChangePercent": -3.08,
+      "dayVolume": 599,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 2600,
-          "volume": 69
+          "date": "2026-12-23",
+          "close": 2520,
+          "volume": 599
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "PALC",
       "name": "PALM COTE D'IVOIRE",
-      "previousClose": 7500,
-      "lastPrice": 7550,
-      "openPrice": 7500,
-      "dayChangePct": 0.67,
-      "dailyChangePercent": 0.67,
-      "dayVolume": 429,
+      "previousClose": 7550,
+      "lastPrice": 7500,
+      "openPrice": 7555,
+      "dayChangePct": -0.66,
+      "dailyChangePercent": -0.66,
+      "dayVolume": 473,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7550,
-          "volume": 429
+          "date": "2026-12-23",
+          "close": 7500,
+          "volume": 473
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "PRSC",
       "name": "TRACTAFRIC MOTORS COTE D'IVOIRE",
-      "previousClose": 3655,
-      "lastPrice": 3600,
-      "openPrice": 3655,
-      "dayChangePct": -1.5,
-      "dailyChangePercent": -1.5,
-      "dayVolume": 20,
+      "previousClose": 3600,
+      "lastPrice": 3365,
+      "openPrice": 3600,
+      "dayChangePct": -6.53,
+      "dailyChangePercent": -6.53,
+      "dayVolume": 96,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 3600,
-          "volume": 20
+          "date": "2026-12-23",
+          "close": 3365,
+          "volume": 96
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SAFC",
       "name": "SAFCA COTE D'IVOIRE",
-      "previousClose": 2550,
+      "previousClose": 2500,
       "lastPrice": 2500,
-      "openPrice": 2545,
-      "dayChangePct": -1.96,
-      "dailyChangePercent": -1.96,
-      "dayVolume": 12008,
+      "openPrice": 2540,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 32413,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 2500,
-          "volume": 12008
+          "volume": 32413
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SCRC",
       "name": "SUCRIVOIRE COTE D'IVOIRE",
-      "previousClose": 1300,
-      "lastPrice": 1260,
-      "openPrice": 1330,
-      "dayChangePct": -3.08,
-      "dailyChangePercent": -3.08,
-      "dayVolume": 9065,
+      "previousClose": 1260,
+      "lastPrice": 1300,
+      "openPrice": 1290,
+      "dayChangePct": 3.17,
+      "dailyChangePercent": 3.17,
+      "dayVolume": 5081,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 1260,
-          "volume": 9065
+          "date": "2026-12-23",
+          "close": 1300,
+          "volume": 5081
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SDCC",
       "name": "SODE COTE D'IVOIRE",
       "previousClose": 11200,
-      "lastPrice": 11200,
+      "lastPrice": 10360,
       "openPrice": 11200,
-      "dayChangePct": 0,
-      "dailyChangePercent": 0,
-      "dayVolume": 63,
+      "dayChangePct": -7.5,
+      "dailyChangePercent": -7.5,
+      "dayVolume": 5194,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 11200,
-          "volume": 63
+          "date": "2026-12-23",
+          "close": 10360,
+          "volume": 5194
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SDSC",
       "name": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
-      "previousClose": 2135,
-      "lastPrice": 2270,
-      "openPrice": 2135,
-      "dayChangePct": 6.32,
-      "dailyChangePercent": 6.32,
-      "dayVolume": 8306,
+      "previousClose": 2270,
+      "lastPrice": 2245,
+      "openPrice": 2200,
+      "dayChangePct": -1.1,
+      "dailyChangePercent": -1.1,
+      "dayVolume": 9430,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 2270,
-          "volume": 8306
+          "date": "2026-12-23",
+          "close": 2245,
+          "volume": 9430
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SEMC",
@@ -693,83 +693,83 @@
       "dailyChangePercent": 0,
       "dayVolume": 0,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 1495,
           "volume": 0
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SGBC",
       "name": "SOCIETE GENERALE COTE D'IVOIRE",
-      "previousClose": 37090,
-      "lastPrice": 37145,
-      "openPrice": 37150,
-      "dayChangePct": 0.15,
-      "dailyChangePercent": 0.15,
-      "dayVolume": 6496,
+      "previousClose": 37145,
+      "lastPrice": 36900,
+      "openPrice": 35350,
+      "dayChangePct": -0.66,
+      "dailyChangePercent": -0.66,
+      "dayVolume": 16635,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 37145,
-          "volume": 6496
+          "date": "2026-12-23",
+          "close": 36900,
+          "volume": 16635
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SHEC",
       "name": "VIVO ENERGY COTE D'IVOIRE",
-      "previousClose": 1925,
+      "previousClose": 1900,
       "lastPrice": 1900,
       "openPrice": 1900,
-      "dayChangePct": -1.3,
-      "dailyChangePercent": -1.3,
-      "dayVolume": 970,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 255,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 1900,
-          "volume": 970
+          "volume": 255
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SIBC",
       "name": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
-      "previousClose": 7005,
+      "previousClose": 7200,
       "lastPrice": 7200,
-      "openPrice": 7040,
-      "dayChangePct": 2.78,
-      "dailyChangePercent": 2.78,
-      "dayVolume": 18182,
+      "openPrice": 7200,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 36110,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 7200,
-          "volume": 18182
+          "volume": 36110
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SICC",
@@ -780,298 +780,297 @@
       "dailyChangePercent": 0,
       "dayVolume": 0,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 8400,
           "volume": 0
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SIVC",
       "name": "ERIUM COTE D’IVOIRE",
       "previousClose": 1400,
-      "lastPrice": 1400,
-      "openPrice": 1410,
-      "dayChangePct": 0,
-      "dailyChangePercent": 0,
-      "dayVolume": 532,
+      "lastPrice": 1495,
+      "openPrice": 1400,
+      "dayChangePct": 6.79,
+      "dailyChangePercent": 6.79,
+      "dayVolume": 556,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 1400,
-          "volume": 532
+          "date": "2026-12-23",
+          "close": 1495,
+          "volume": 556
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SLBC",
       "name": "SOLIBRA COTE D'IVOIRE",
-      "previousClose": 39600,
+      "previousClose": 39000,
       "lastPrice": 39000,
       "openPrice": 39000,
-      "dayChangePct": -1.52,
-      "dailyChangePercent": -1.52,
-      "dayVolume": 83,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 13,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 39000,
-          "volume": 83
+          "volume": 13
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SMBC",
       "name": "SMB COTE D'IVOIRE",
-      "previousClose": 17205,
-      "lastPrice": 17650,
-      "openPrice": 17500,
-      "dayChangePct": 2.59,
-      "dailyChangePercent": 2.59,
-      "dayVolume": 3085,
+      "previousClose": 17650,
+      "lastPrice": 17450,
+      "openPrice": 18000,
+      "dayChangePct": -1.13,
+      "dailyChangePercent": -1.13,
+      "dayVolume": 128,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 17650,
-          "volume": 3085
+          "date": "2026-12-23",
+          "close": 17450,
+          "volume": 128
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SNTS",
       "name": "SONATEL SENEGAL",
-      "previousClose": 3990,
+      "previousClose": 3995,
       "lastPrice": 3995,
-      "openPrice": 3990,
-      "dayChangePct": 0.13,
-      "dailyChangePercent": 0.13,
-      "dayVolume": 32276,
+      "openPrice": 3995,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 97993,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 3995,
-          "volume": 32276
+          "volume": 97993
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SOGC",
       "name": "SOGB COTE D'IVOIRE",
-      "previousClose": 7550,
-      "lastPrice": 7545,
-      "openPrice": 7550,
-      "dayChangePct": -0.07,
-      "dailyChangePercent": -0.07,
-      "dayVolume": 358,
+      "previousClose": 7545,
+      "lastPrice": 7800,
+      "openPrice": 7545,
+      "dayChangePct": 3.38,
+      "dailyChangePercent": 3.38,
+      "dayVolume": 3467,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7545,
-          "volume": 358
+          "date": "2026-12-23",
+          "close": 7800,
+          "volume": 3467
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "SPHC",
       "name": "SAPH COTE D'IVOIRE",
       "previousClose": 7550,
-      "lastPrice": 7550,
-      "openPrice": 7600,
-      "dayChangePct": 0,
-      "dailyChangePercent": 0,
-      "dayVolume": 1026,
+      "lastPrice": 7545,
+      "openPrice": 7550,
+      "dayChangePct": -0.07,
+      "dailyChangePercent": -0.07,
+      "dayVolume": 1608,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 7550,
-          "volume": 1026
+          "date": "2026-12-23",
+          "close": 7545,
+          "volume": 1608
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "STAC",
       "name": "SETAO COTE D'IVOIRE",
-      "previousClose": 2150,
-      "lastPrice": 2145,
-      "openPrice": 2000,
-      "dayChangePct": -0.23,
-      "dailyChangePercent": -0.23,
-      "dayVolume": 6348,
+      "previousClose": 2145,
+      "lastPrice": 2200,
+      "openPrice": 2200,
+      "dayChangePct": 2.56,
+      "dailyChangePercent": 2.56,
+      "dayVolume": 1144,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 2145,
-          "volume": 6348
+          "date": "2026-12-23",
+          "close": 2200,
+          "volume": 1144
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "STBC",
       "name": "SITAB COTE D'IVOIRE",
-      "previousClose": 20500,
-      "lastPrice": 20420,
-      "openPrice": 20500,
-      "dayChangePct": -0.39,
-      "dailyChangePercent": -0.39,
-      "dayVolume": 139,
+      "previousClose": 20420,
+      "lastPrice": 20450,
+      "openPrice": 20400,
+      "dayChangePct": 0.15,
+      "dailyChangePercent": 0.15,
+      "dayVolume": 431,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 20420,
-          "volume": 139
+          "date": "2026-12-23",
+          "close": 20450,
+          "volume": 431
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "TTLC",
       "name": "TOTALENERGIES MARKETING COTE D'IVOIRE",
-      "previousClose": 2640,
-      "lastPrice": 2745,
-      "openPrice": 2640,
-      "dayChangePct": 3.98,
-      "dailyChangePercent": 3.98,
-      "dayVolume": 10295,
+      "previousClose": 2745,
+      "lastPrice": 2775,
+      "openPrice": 2730,
+      "dayChangePct": 1.09,
+      "dailyChangePercent": 1.09,
+      "dayVolume": 1321,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
-          "close": 2745,
-          "volume": 10295
+          "date": "2026-12-23",
+          "close": 2775,
+          "volume": 1321
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "TTLS",
       "name": "TOTALENERGIES MARKETING SENEGAL",
-      "previousClose": 3445,
+      "previousClose": 3400,
       "lastPrice": 3400,
-      "openPrice": 3445,
-      "dayChangePct": -1.31,
-      "dailyChangePercent": -1.31,
-      "dayVolume": 4816,
+      "openPrice": 3400,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 3626,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 3400,
-          "volume": 4816
+          "volume": 3626
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "UNLC",
       "name": "UNILEVER COTE D'IVOIRE",
-      "previousClose": 41625,
+      "previousClose": 44745,
       "lastPrice": 44745,
-      "openPrice": 41625,
-      "dayChangePct": 7.5,
-      "dailyChangePercent": 7.5,
-      "dayVolume": 4,
+      "dayChangePct": 0,
+      "dailyChangePercent": 0,
+      "dayVolume": 0,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 44745,
-          "volume": 4
+          "volume": 0
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     },
     {
       "symbol": "UNXC",
       "name": "UNIWAX COTE D'IVOIRE",
       "previousClose": 1700,
       "lastPrice": 1700,
-      "openPrice": 1705,
+      "openPrice": 1690,
       "dayChangePct": 0,
       "dailyChangePercent": 0,
-      "dayVolume": 6421,
+      "dayVolume": 6714,
       "currency": "XOF",
-      "sessionDate": "2026-12-22",
+      "sessionDate": "2026-12-23",
       "priceSeries": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "close": 1700,
-          "volume": 6421
+          "volume": 6714
         }
       ],
       "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
-      "fetchedAt": "2026-12-22T17:52:33.009Z"
+      "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
+      "fetchedAt": "2026-12-23T17:52:05.793Z"
     }
   ],
   "source": "BRVM — Bulletin officiel de la cote (clôture validée)",
-  "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
+  "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
   "certification": {
     "status": "official-brvm-session-closed",
-    "sessionDate": "2026-12-22",
-    "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261222.pdf",
+    "sessionDate": "2026-12-23",
+    "sourceUrl": "https://bfin.brvm.org/boc/BOC_JOUR/BOC_20261223.pdf",
     "method": "boc-pdf",
-    "documentSha256": "827fda24548160984263bc710d1565ac5e73d5116a18f89c445f11cb90cfc3cb",
+    "documentSha256": "9669a0cbe8c43a8bbf81c0038827bacc95b83bdbed2b79bf6a09c6d83d143792",
     "continuityChecked": true,
     "continuityStatus": "ok",
     "continuityRate": 1,
     "continuityMatches": 48,
     "continuityComparable": 48,
-    "previousPublishedSession": "2026-12-21"
+    "previousPublishedSession": "2026-12-22"
   },
-  "sessionDate": "2026-12-22",
-  "fetchedAt": "2026-12-22T17:52:33.009Z"
+  "sessionDate": "2026-12-23",
+  "fetchedAt": "2026-12-23T17:52:05.793Z"
 }
